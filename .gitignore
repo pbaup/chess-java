@@ -1,0 +1,11 @@
+# Compiled output
+bin/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS noise
+.DS_Store
